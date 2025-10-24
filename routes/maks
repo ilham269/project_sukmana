@@ -1,0 +1,68 @@
+
+// Route::get('post', function () {
+//     });
+// menampilkan data tertentu
+//    return $post = post::where('id', 1)->first();
+
+// merubah data
+// $post = post::find(1);
+// $post->content = "Ini adalah isi ke-1 yang sudah di update";
+// $post->save();
+// return $post;
+
+
+// menghapus data
+// $post = post::find(1);
+// $post->delete();
+// return $post;
+
+
+// menambahkan data
+// $post = new post;
+// $post->title = "Judul ke-3";
+// $post->content = "Ini adalah isi ke-3";
+// $post->save();
+// return $post;
+
+// menampilkan semua data
+// $post = post::all();
+
+
+
+    // return view('tampilanpost' , compact('post'));
+
+
+
+
+      // menampilkan data tertentu
+    // return $biodata = biodata::where('nama_lengkap', 5)->first();
+
+    
+    // menghapus data 
+    // $biodata = biodata::find(1);
+    // $biodata->delete();
+    // return $biodata;
+
+
+    //merubah data
+    // $biodata = biodata::find(1);
+    // $biodata->alamat = "Jl. Melati No. 45";
+    // $biodata->no_hp = "08123456781";
+    // $biodata->save();
+    // return $biodata;
+  
+    //menambahkan data baru
+    // $biodata = new biodata;
+    // $biodata->nama_lengkap = "Ahmad Fauzi";
+    // $biodata->jenis_kelamin = "Laki-laki";
+    // $biodata->tanggal_lahir = "2007-05-21";
+    // $biodata->tempat_lahir = "Bandung";
+    // $biodata->agama = "Islam";
+    // $biodata->alamat = "Jl. Kenanga No. 12";
+    // $biodata->no_hp = "08123456780";
+    // $biodata->email = "ahmadfauzi@gmail.com";
+    // $biodata->save();
+    // return $biodata;
+    // return $biodata;
+
+//menampilkan semua data
